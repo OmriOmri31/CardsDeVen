@@ -1,49 +1,7 @@
 {
-  "last_updated": "2026-11-15 17:06:23",
+  "last_updated": "2026-11-22 17:53:42",
   "source_url": "https://online.dreamcard.co.il/public/deals",
   "deals": [
-    {
-      "m": "FOX",
-      "c": "DREAMCARD",
-      "d": "פוטרים פריט שני ב- | 50% הנחה",
-      "url": "https://cli.re/5Kw9Em"
-    },
-    {
-      "m": "AMERICAN EAGLE",
-      "c": "DREAMCARD",
-      "d": "SALE | עד- | 40% הנחה | 3 ימים אחרונים"
-    },
-    {
-      "m": "aerie",
-      "c": "DREAMCARD",
-      "d": "3 ימים אחרונים | עד 40% הנחה"
-    },
-    {
-      "m": "THE CHILDREN'S PLACE",
-      "c": "DREAMCARD",
-      "d": "פריט שני ב- 50% הנחה | מהקולקציה החדשה"
-    },
-    {
-      "m": "MANGO",
-      "c": "DREAMCARD",
-      "d": "4 ימים אחרוני | קונים ב- 350 ₪ ומשלמים רק 250 ₪"
-    },
-    {
-      "m": "RUBY BAY",
-      "c": "DREAMCARD",
-      "d": "עד 50% הנחה | על מגוון פריטים"
-    },
-    {
-      "m": "Sabon",
-      "c": "DREAMCARD",
-      "d": "4 ימים אחרונים | 3+3 מתנה | על כל הפריטים בחנויות"
-    },
-    {
-      "m": "FOX HOME",
-      "c": "DREAMCARD",
-      "d": "BLACK FRIDAY SALE | 40% הנחה | + 10% הנחה נוספת | ללקוחות כרטיס האשראי DREAMCARD VIP | למימוש בחנויות ובאתר FOXHOME.CO.IL",
-      "url": "https://cli.re/ry84Kd"
-    },
     {
       "m": "ITAY BRANDS",
       "c": "DREAMCARD",
@@ -58,91 +16,171 @@
     {
       "m": "FOX",
       "c": "DREAMCARD",
-      "d": "(DreamCard VIP) 40% הנחה | על הקולקציה החדשה, בקנייה עד 1,000 ₪ | למימוש בחנויות ובאתר FOX.CO.IL | קוד מימוש: VIP-40 | בלעדי ללקוחות DREAMCARD VIP | 3 ימים אחרונים",
-      "url": "https://cli.re/knRXw7"
-    },
-    {
-      "m": "AMERICAN EAGLE",
-      "c": "DREAMCARD",
-      "d": "(DreamCard VIP) 60% הנחה | עד 3 פריטים לבחירה | למימוש בחנויות ובאתר TERMINALX.COM | קוד מימוש: AENOV60 | 3 ימים אחרון",
-      "url": "https://www.terminalx.com/dreamcard-terminalx/american-eagle-vip?&utm_source=dcvip&utm_medium=app&utm_campaign=ashrai_011126"
-    },
-    {
-      "m": "aerie",
-      "c": "DREAMCARD",
-      "d": "(DreamCard VIP) 60% הנחה | עד 3 פריטים לבחירה | למימוש בחנויות ובאתר TERMINALX.COM | קוד מימוש: AERIENOV60 | בלעדי' לדלקות DREAMCARD VIP | 3 ימים אחרון",
-      "url": "https://www.terminalx.com/dreamcard-terminalx/aerie-vip?&utm_source=dcvip&utm_medium=app&utm_campaign=ashrai_011126"
-    },
-    {
-      "m": "sunglass hut",
-      "c": "DREAMCARD",
-      "d": "(DreamCard VIP) +10% הנחה נוספת | על מבצעי החנות | למימוש בחנויות | 3 ימים אחרונים | בלעדי לקוחות DREAMCARD VIP"
-    },
-    {
-      "m": "RUBY BAY",
-      "c": "DREAMCARD",
-      "d": "(DreamCard VIP) 50% הנחה | על הפריט השני, עד 4 פריטים לבחירה | למימוש בחנויות ובאתר TERMINALX.COM | קוד מימוש: RUBYNOV50 | בלעדי לדלקות DREAMCARD VIP | 3 ימים אחרוני",
-      "url": "https://www.terminalx.com/dreamcard-terminalx/dcvip-ruby-bay?&utm_source=dcvip&utm_medium=app&utm_campaign=ashrai_011126"
-    },
-    {
-      "m": "THE CHILDREN'S PLACE",
-      "c": "DREAMCARD",
-      "d": "(DreamCard VIP) 40% הנחה | על הקולקציה החדשה | למימוש בחנויות ובאתר TERMINALX.COM | קוד מימוש: TCPNOV40 | 3 ימי אחרוני | בלעדי ללקוחות DREAMCARD VIP",
-      "url": "https://www.terminalx.com/dreamcard-terminalx/tcp-vip?&utm_source=dcvip&utm_medium=app&utm_campaign=ashrai_011126"
-    },
-    {
-      "m": "flying tiger copenhagen",
-      "c": "DREAMCARD",
-      "d": "(DreamCard VIP) בלעדי! ללקוחות DREAMCARD VIP | 3 ימי אחריות | 20 ₪ הנחה | בקנייה ב-100 ₪, כולל כפולות | למימוש בחנויות"
-    },
-    {
-      "m": "JUMBO",
-      "c": "DREAMCARD",
-      "d": "(DreamCard VIP) 20% הנחה | על קטגורית אחסון וארגון הבית | למימוש בחנויות | 3 ימים אחרון | בלעדי! ללקוחות DREAMCARD VIP"
-    },
-    {
-      "m": "TERMINAL X",
-      "c": "DREAMCARD",
-      "d": "(DreamCard VIP) 20% הנחה | על המותג NEW BALANCE | למימוש בחנויות ובאתר TERMINALX.COM | קוד מימוש: TXNEWBALANCE20 | בלעדי ללקוחות DREAMCARD VIP | 3 ימים אחרון",
-      "url": "https://www.terminalx.com/dreamcard-terminalx/txvip?&utm_source=dcvip&utm_medium=app&utm_campaign=ashrai_011126"
-    },
-    {
-      "m": "dyson",
-      "c": "DREAMCARD",
-      "d": "(DreamCard VIP) 3 ימים אחרוני | 5% הנחה | על רובוט שואב ושוטף | למימוש בחנויות"
-    },
-    {
-      "m": "Sabina",
-      "c": "DREAMCARD",
-      "d": "(DreamCard VIP) 50% הנחה | על כל החנות, עד 2 פריטים לבחירה | למימוש בחנויות | 3 ימים אחרון | בערדי לקוחות DREAMCARD VIP"
-    },
-    {
-      "m": "QUIKSILVER",
-      "c": "DREAMCARD",
-      "d": "(DreamCard VIP) 50% הנחה | על קולקציית אופנת החורף | למימוש בחנויות ובאתר TERMINALX.COM | קוד מימוש: BILLANOV50 | בלעדי ללקוחות DREAMCARD VIP | 3 ימים אחרוני",
-      "url": "https://www.terminalx.com/dreamcard-terminalx/surf?&utm_source=dcvip&utm_medium=app&utm_campaign=ashrai_011126"
+      "d": "BLACK FRIDAY SALE | 40% הנחה | 10% הנחה נוספת ללקוחות כרטיס האשראי DREAMCARD VIP | למימוש בחנויות ובאתר FOX.CO.IL | קוד מימוש: VIP-10",
+      "url": "https://cli.re/ry9kj3"
     },
     {
       "m": "FOX HOME",
       "c": "DREAMCARD",
-      "d": "(DreamCard VIP) BLACK FRIDAY SALE | 40% הנחה | + 10% הנחה נוספת | ללקוחות כרטיסי האשראי DREAMCARD VIP | למימוש בחנויות ובאתר FOXHOME.CO.IL | קוד מימוש: VIP-10",
-      "url": "https://cli.re/ry84Kd"
+      "d": "BLACK FRIDAY SALE | 40% הנחה | + 10% הנחה נוספת | ללקוחות כרטיסי האשראי DREAMCARD VIP | למימוש בחנויות ובאתר FOXHOME.CO.IL | קוד מימוש: VIP-10",
+      "url": "https://cli.re/Dv7jKA"
+    },
+    {
+      "m": "AMERICAN EAGLE",
+      "c": "DREAMCARD",
+      "d": "BLACK FRIDAY SALE | 40% הנחה | 10% הנחה נוספת + | ללקוחות כרטיסי האשראי DREAMCARD VIP | למימוש בחנויות ובאתר TERMINALX.COM | קוד מימוש: VIP-10",
+      "url": "https://www.terminalx.com/collections/blue-friday-10-off?utm_source=dcvip&utm_medium=app&utm_campaign=dcvip_black_friday_extra_10pctoff_161126"
+    },
+    {
+      "m": "aerie",
+      "c": "DREAMCARD",
+      "d": "BLACK FRIDAY SALE | 40% הנחה | + 10% הנחה נוספת ללקוחות כרטיס האשראי DREAMCARD VIP | למימוש בחנויות ובאתר TERMINALX.COM | קוד מימוש: VIP-10",
+      "url": "https://www.terminalx.com/collections/blue-friday-10-off?utm_source=dcvip&utm_medium=app&utm_campaign=dcvip_black_friday_extra_10pctoff_161126"
+    },
+    {
+      "m": "MANGO",
+      "c": "DREAMCARD",
+      "d": "BLACK FRIDAY SALE | 40% הנחה | + 10% הנחה נוספת | ללקוחות כרטיסי האשראי DREAMCARD VIP | למימוש בחנויות ובאתר TERMINALX.COM | קוד מימוש: VIP-10",
+      "url": "https://www.terminalx.com/collections/blue-friday-10-off?utm_source=dcvip&utm_medium=app&utm_campaign=dcvip_black_friday_extra_10pctoff_161126"
+    },
+    {
+      "m": "Foot Locker",
+      "c": "DREAMCARD",
+      "d": "BLACK FRIDAY | פריט שני ב- 50% הנחה בחנויות | על מגוון ענק של ביגוד מקולקציית החורף | + 10% הנחה נוספת | ללקוחות כרטיס האשראי DREAMCARD VIP | למבצעים נוספים באתר FOOTLOCKER.CO.IL | קוד מימוש: VIP-10",
+      "url": "https://cli.re/9M7NAP"
+    },
+    {
+      "m": "סאניאג'",
+      "c": "DREAMCARD",
+      "d": "BLACK FRIDAY SALE | 2+2 מתנה על כל הפריטים בחנויות | + 10% הנחה נוספת ללקוחות כרטיס האשראי DREAMCARD VIP למימוש בחנויות ובאתר LALINE.CO.IL קוד מימוש: VIP-10",
+      "url": "https://cli.re/NBjK8x"
+    },
+    {
+      "m": "THE CHILDREN'S PLACE",
+      "c": "DREAMCARD",
+      "d": "BLACK FRIDAY SALE | 40% הנחה | + 10% הנחה נוספת | ללקוחות כרטיסי האשראי DREAMCARD VIP | למימוש בחנויות ובאתר TERMINALX.COM | קוד מימוש: VIP-10",
+      "url": "https://www.terminalx.com/collections/blue-friday-10-off?utm_source=dcvip&utm_medium=app&utm_campaign=dcvip_black_friday_extra_10pctoff_161126"
+    },
+    {
+      "m": "RUBY BAY",
+      "c": "DREAMCARD",
+      "d": "BLACK FRIDAY SALE | 30%-50% הנחה | + 10% הנחה נוספת | ללקוחות כרטיסי האשראי DREAMCARD VIP | למימוש בחנויות ובאתר TERMINALX.COM | קוד מימוש: VIP-10",
+      "url": "https://www.terminalx.com/collections/blue-friday-10-off?utm_source=dcvip&utm_medium=app&utm_campaign=dcvip_black_friday_extra_10pctoff_161126"
+    },
+    {
+      "m": "BILLABONG",
+      "c": "DREAMCARD",
+      "d": "BLACK FRIDAY SALE | 40% הנחה | + 10% הנחה נוספת ללקוחות כרטיסי האשראי DREAMCARD VIP | למימוש בחנויות ובאתר TERMINALX.COM | קוד מימוש: VIP-10",
+      "url": "https://www.terminalx.com/collections/blue-friday-10-off?utm_source=dcvip&utm_medium=app&utm_campaign=dcvip_black_friday_extra_10pctoff_161126"
+    },
+    {
+      "m": "Quiksilver / ROXY",
+      "c": "DREAMCARD",
+      "d": "BLACK FRIDAY SALE | 40% הנחה | + 10% הנחה נוספת ללקוחות כרטיסי האשראי DREAMCARD VIP | למימוש בחנויות ובאתר TERMINALX.COM | קוד מימוש: VIP-10",
+      "url": "https://www.terminalx.com/collections/blue-friday-10-off?utm_source=dcvip&utm_medium=app&utm_campaign=dcvip_black_friday_extra_10pctoff_161126"
+    },
+    {
+      "m": "JUMBO Greece",
+      "c": "DREAMCARD",
+      "d": "BLACK FRIDAY SALE | מקרן חום 1000W BOSS | 99₪ | במקום 149₪ | + 10% הנחה נוספת | לזכות כרטיס האשראי DREAMCARD VIP | למימוש בחנויות"
+    },
+    {
+      "m": "dyson",
+      "c": "DREAMCARD",
+      "d": "BLACK FRIDAY SALE | AIRWRAP | ₪1,780 | במקום ₪2,100 | למימוש בחנויות"
     },
     {
       "m": "ITAY BRANDS",
       "c": "DREAMCARD",
-      "d": "(DreamCard VIP) 30% הנחה | + 10% הנחה נוספת | ללקוחות כרטיסי האשראי DREAMCARD VIP | למימוש בחנויות ובאתר ITAYBRANDS.CO.IL | קוד מימוש: VIP-10",
+      "d": "(DreamCard VIP) 30% הנחה | + 10% הנחה נוספת | בלעדי ללקוחות DREAMCARD VIP | למימוש בחנויות ובאתר ITAYBRANDS.CO.IL | קוד מימוש: VIP-10",
       "url": "https://cli.re/3Mo2dx"
     },
     {
       "m": "שילב",
       "c": "DREAMCARD",
-      "d": "(DreamCard VIP) בלעדי לקוחות DREAMCARD VIP | BLACK FRIDAY SALE | 20%-30% הנחה על מחלקת האופנה והביגוד הראשוני | 10% הנחה נוספת ללקוחות כרטיס האשראי DREAMCARD VIP למימוש בחנויות"
+      "d": "(DreamCard VIP) בלעדי לקוחות DREAMCARD VIP | BLACK FRIDAY SALE | 20%-30% הנחה | על מחלקת האופנה והביגוד הראשוני | 10% + הנחה נוספת | ללקוחות כרטיס האשראי DREAMCARD VIP | למימוש בחנויות",
+      "url": "https://cli.re/AXnedX"
     },
     {
       "m": "sunglass hut",
       "c": "DREAMCARD",
-      "d": "(DreamCard VIP) BLACK FRIDAY SALE | עד 50% הנחה | + 10% הנחה נוספת | ללקוחות כרטיס האשראי DREAMCARD VIP | למימוש בחנויות"
+      "d": "(DreamCard VIP) עד 50% הנחה | + 10% הנחה נוספת ללקוחות כרטיס האשראי DREAMCARD VIP | למימוש בחנויות | בלעדי ללקוחות DREAMCARD VIP"
+    },
+    {
+      "m": "FOX",
+      "c": "DREAMCARD",
+      "d": "(DreamCard VIP) 40% הנחה | 10% + הנחה נוספת | לקחות כרטיס האשראי DREAMCARD VIP | למימוש בחנויות ובאתר FOX.CO.IL | קוד מימוש: VIP-10",
+      "url": "https://cli.re/ry9kj3"
+    },
+    {
+      "m": "FOX HOME",
+      "c": "DREAMCARD",
+      "d": "(DreamCard VIP) בלעדי ללקוחות DREAMCARD VIP | BLACK FRIDAY SALE | 40% הנחה | + 10% הנחה נוספת | ללקוחות כרטיס האשראי DREAMCARD VIP | למימוש בחנויות ובאתר FOXHOME.CO.IL | קוד מימוש: VIP-10",
+      "url": "https://cli.re/Dv7jKA"
+    },
+    {
+      "m": "AMERICAN EAGLE",
+      "c": "DREAMCARD",
+      "d": "(DreamCard VIP) 40% הנחה | + 10% הנחה נוספת | ללקוחות כרטיסי האשראי DREAMCARD VIP | למימוש בחנויות ובאתר TERMINALX.COM | קוד מימוש: VIP-10",
+      "url": "https://www.terminalx.com/collections/blue-friday-10-off?utm_source=dcvip&utm_medium=app&utm_campaign=dcvip_black_friday_extra_10pctoff_161126"
+    },
+    {
+      "m": "aerie",
+      "c": "DREAMCARD",
+      "d": "(DreamCard VIP) 40% הנחה | 10% + הנחה נוספת | ללקוחות כרטיס האשראי DREAMCARD VIP | למימוש בחנויות ובאתר TERMINALX.COM | קוד מימוש: VIP-10",
+      "url": "https://www.terminalx.com/collections/blue-friday-10-off?utm_source=dcvip&utm_medium=app&utm_campaign=dcvip_black_friday_extra_10pctoff_161126"
+    },
+    {
+      "m": "MANGO",
+      "c": "DREAMCARD",
+      "d": "(DreamCard VIP) 40% הנחה | + 10% הנחה נוספת ללקוחות כרטיס האשראי DREAMCARD VIP | למימוש בחנויות ובאתר TERMINALX.COM | קוד מימוש: VIP-10",
+      "url": "https://www.terminalx.com/collections/blue-friday-10-off?utm_source=dcvip&utm_medium=app&utm_campaign=dcvip_black_friday_extra_10pctoff_161126"
+    },
+    {
+      "m": "Foot Locker",
+      "c": "DREAMCARD",
+      "d": "(DreamCard VIP) 50% הנחה בחנויות פרייט שני ב- | על מבחר ענק של ביגוד מקולקציית החורף | + 10% הנחה נוספת | ללקוחות כרטיס האשראי DREAMCARD VIP | למבצעים נוספים באתר FOOTLOCKER.CO.IL | קוד מימוש: VIP-10",
+      "url": "https://cli.re/9M7NAP"
+    },
+    {
+      "m": "ענניה",
+      "c": "DREAMCARD",
+      "d": "(DreamCard VIP) בלעדי ללקוחות DREAMCARD VIP | BLACK FRIDAY SALE | 2+2 מתנה על כל הפריטים בחנויות | + 10% הנחה נוספת ללקוחות כרטיס האשראי DREAMCARD VIP | למימוש בחנויות ובאתר LALINE.CO.IL | קוד מימוש: VIP-10",
+      "url": "https://cli.re/NBjK8x"
+    },
+    {
+      "m": "THE CHILDREN'S PLACE",
+      "c": "DREAMCARD",
+      "d": "(DreamCard VIP) בלעדי ללקוחות DREAMCARD VIP | BLACK FRIDAY SALE | 40% הנחה | + 10% הנחה נוספת | ללקוחות כרטיסי האשראי DREAMCARD VIP | למימוש בחנויות ובאתר TERMINALX.COM | קוד מימוש: VIP-10",
+      "url": "https://www.terminalx.com/collections/blue-friday-10-off?utm_source=dcvip&utm_medium=app&utm_campaign=dcvip_black_friday_extra_10pctoff_161126"
+    },
+    {
+      "m": "RUBY BAY",
+      "c": "DREAMCARD",
+      "d": "(DreamCard VIP) בלעדי לדלקוחות DREAMCARD VIP | BLACK FRIDAY SALE | 30%-50% הנחה | + 10% הנחה נוספת | ללקוחות כרטיס האשראי DREAMCARD VIP | למימוש בחנויות ובאתר TERMINALX.COM | קוד מימוש: VIP-10",
+      "url": "https://www.terminalx.com/collections/blue-friday-10-off?utm_source=dcvip&utm_medium=app&utm_campaign=dcvip_black_friday_extra_10pctoff_161126"
+    },
+    {
+      "m": "BILLABONG",
+      "c": "DREAMCARD",
+      "d": "(DreamCard VIP) בלעדי ללקוחות DREAMCARD VIP | BLACK FRIDAY SALE | 40% הנחה | + 10% הנחה נוספת | ללקוחות כרטיס האשראי DREAMCARD VIP | למימוש בחנויות ובאתר TERMINALX.COM | קוד מימוש: VIP-10",
+      "url": "https://www.terminalx.com/collections/blue-friday-10-off?utm_source=dcvip&utm_medium=app&utm_campaign=dcvip_black_friday_extra_10pctoff_161126"
+    },
+    {
+      "m": "DREAMCARD VIP",
+      "c": "DREAMCARD",
+      "d": "(DreamCard VIP) 40% הנחה | 10% + הנחה נוספת | ללקוחות כרטיס האשראי DREAMCARD VIP | למימוש בחנויות ובאתר TERMINALX.COM | קוד מימוש: VIP-10",
+      "url": "https://www.terminalx.com/collections/blue-friday-10-off?utm_source=dcvip&utm_medium=app&utm_campaign=dcvip_black_friday_extra_10pctoff_161126"
+    },
+    {
+      "m": "JUMBO",
+      "c": "DREAMCARD",
+      "d": "(DreamCard VIP) בלעדי ללקוחות DREAMCARD VIP | BLACK FRIDAY SALE | מקרן חום 1000W BOSS | 99₪ | במקום 149₪ | + 10% הנחה נוספת | ללקוחות כרטיס האשראי DREAMCARD VIP | למימוש בחנויות"
+    },
+    {
+      "m": "dyson",
+      "c": "DREAMCARD",
+      "d": "(DreamCard VIP) AIRWRAP | ₪1,780 | במקום ₪2,100 | למימוש בחנויות"
     }
   ]
 }
